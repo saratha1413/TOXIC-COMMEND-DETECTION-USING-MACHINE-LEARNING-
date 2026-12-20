@@ -27,4 +27,4 @@ This project detects toxic, abusive comments using Python, NLP & Machine Learnin
 
 ## Project By
 Saratha C
-Diploma in Computer Engineering
+Bsc- Cs- Ai&Ds
